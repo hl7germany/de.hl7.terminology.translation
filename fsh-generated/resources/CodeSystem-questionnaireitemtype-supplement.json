@@ -1,0 +1,177 @@
+{
+  "resourceType": "CodeSystem",
+  "status": "draft",
+  "content": "supplement",
+  "name": "SupplementQuestionnaireItemType",
+  "id": "questionnaireitemtype-supplement",
+  "title": "Supplement QuestionnaireItemType",
+  "description": "CodeSystem Supplement mit Deutschen Übersetzungen für QuestionnaireItemType",
+  "version": "0.1.0",
+  "url": "http://fhir.de/terminologie/CodeSystem/questionnaireitemtype-supplement",
+  "concept": [
+    {
+      "code": "group",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Group"
+        }
+      ]
+    },
+    {
+      "code": "display",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Display"
+        }
+      ]
+    },
+    {
+      "code": "question",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Question"
+        }
+      ]
+    },
+    {
+      "code": "boolean",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Boolean"
+        }
+      ]
+    },
+    {
+      "code": "decimal",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Decimal"
+        }
+      ]
+    },
+    {
+      "code": "integer",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Integer"
+        }
+      ]
+    },
+    {
+      "code": "date",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Date"
+        }
+      ]
+    },
+    {
+      "code": "dateTime",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Date Time"
+        }
+      ]
+    },
+    {
+      "code": "time",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Time"
+        }
+      ]
+    },
+    {
+      "code": "string",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "String"
+        }
+      ]
+    },
+    {
+      "code": "text",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Text"
+        }
+      ]
+    },
+    {
+      "code": "url",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Url"
+        }
+      ]
+    },
+    {
+      "code": "choice",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Choice"
+        }
+      ]
+    },
+    {
+      "code": "open-choice",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Open Choice"
+        }
+      ]
+    },
+    {
+      "code": "quantity",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Quantity"
+        }
+      ]
+    },
+    {
+      "code": "attachment",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Attachment"
+        }
+      ]
+    },
+    {
+      "code": "reference",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Reference"
+        }
+      ]
+    }
+  ],
+  "language": "de-DE",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type",
+      "valueCode": "lang-pack"
+    }
+  ],
+  "date": "2022-02-09",
+  "experimental": true,
+  "publisher": "HL7 Deutschland e.V. (Technisches Komitee FHIR)",
+  "supplements": "http://hl7.org/fhir/item-type|4.0.1"
+}
