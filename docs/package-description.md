@@ -6,7 +6,7 @@ Weitere Informationen finden Sie unter:
 - HL7 Deutschland e.V.: [https://hl7.de](https://hl7.de "Externer Link zur Internetseite von HL7 Deutschland (Öffnet neues Fenster)"){:target="_blank"}
  
 #### Information zum FHIR-Package
-Das FHIR-Package de.hl7.terminology.translation.r4 enthält vorerst 24 CodeSystem-Supplements mit deutschen de-DE-Bezeichnungen. Die Supplements ergänzen ausgewählte Kodiersysteme aus FHIR R4 und der HL7 Terminology (THO) sowie die Ländercodes nach ISO 3166.
+Das FHIR-Package de.hl7.terminology.translation.r4 enthält vorerst 40 CodeSystem-Supplements mit deutschen de-DE-Bezeichnungen. Die Supplements ergänzen ausgewählte Kodiersysteme aus FHIR R4 und der HL7 Terminology (THO) sowie die Ländercodes nach ISO 3166.
  
 Die Übersetzungen sind als Supplements umgesetzt und beziehen sich auf die jeweiligen Basiskodiersysteme.
  

@@ -1,0 +1,51 @@
+{
+  "resourceType": "CodeSystem",
+  "status": "draft",
+  "content": "supplement",
+  "name": "SupplementAllergyIntoleranceCriticality",
+  "id": "allergyintolerancecriticality-supplement",
+  "title": "Supplement AllergyIntoleranceCriticality",
+  "description": "CodeSystem Supplement mit Deutschen Übersetzungen für AllergyIntoleranceCriticality",
+  "version": "0.1.0",
+  "url": "http://fhir.de/terminologie/CodeSystem/allergyintolerancecriticality-supplement",
+  "concept": [
+    {
+      "code": "low",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Niedriges Risiko"
+        }
+      ]
+    },
+    {
+      "code": "high",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Hohes Risiko"
+        }
+      ]
+    },
+    {
+      "code": "unable-to-assess",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Risiko nicht einzuschätzen"
+        }
+      ]
+    }
+  ],
+  "language": "de-DE",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type",
+      "valueCode": "lang-pack"
+    }
+  ],
+  "date": "2022-02-09",
+  "experimental": true,
+  "publisher": "HL7 Deutschland e.V. (Technisches Komitee FHIR)",
+  "supplements": "http://hl7.org/fhir/allergy-intolerance-criticality|4.0.1"
+}

@@ -1,0 +1,105 @@
+{
+  "resourceType": "CodeSystem",
+  "status": "draft",
+  "content": "supplement",
+  "name": "SupplementCarePlanIntent",
+  "id": "careplanintent-supplement",
+  "title": "Supplement CarePlanIntent",
+  "description": "CodeSystem Supplement mit Deutschen Übersetzungen für CarePlanIntent",
+  "version": "0.1.0",
+  "url": "http://fhir.de/terminologie/CodeSystem/careplanintent-supplement",
+  "concept": [
+    {
+      "code": "proposal",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Vorschlag"
+        }
+      ]
+    },
+    {
+      "code": "plan",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Plan"
+        }
+      ]
+    },
+    {
+      "code": "directive",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Richtlinie"
+        }
+      ]
+    },
+    {
+      "code": "order",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Auftrag"
+        }
+      ]
+    },
+    {
+      "code": "original-order",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Ursprünglicher Auftrag"
+        }
+      ]
+    },
+    {
+      "code": "reflex-order",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Auftrag als Reaktion auf erste Ergebnisse"
+        }
+      ]
+    },
+    {
+      "code": "filler-order",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Auftrag des Leistungserbringers"
+        }
+      ]
+    },
+    {
+      "code": "instance-order",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Unterauftrag"
+        }
+      ]
+    },
+    {
+      "code": "option",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Option"
+        }
+      ]
+    }
+  ],
+  "language": "de-DE",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type",
+      "valueCode": "lang-pack"
+    }
+  ],
+  "date": "2022-02-09",
+  "experimental": true,
+  "publisher": "HL7 Deutschland e.V. (Technisches Komitee FHIR)",
+  "supplements": "http://hl7.org/fhir/request-intent|4.0.1"
+}

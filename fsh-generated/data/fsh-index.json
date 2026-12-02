@@ -8,6 +8,54 @@
     "endLine": 30
   },
   {
+    "outputFile": "CodeSystem-allergyintolerancecategory-supplement.json",
+    "fshName": "SupplementAllergyIntoleranceCategory",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-allergyintolerancecategory-supplement.fsh",
+    "startLine": 1,
+    "endLine": 26
+  },
+  {
+    "outputFile": "CodeSystem-allergyintoleranceclinicalstatuscodes-supplement.json",
+    "fshName": "SupplementAllergyIntoleranceClinicalStatusCodes",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-allergyintoleranceclinicalstatuscodes-supplement.fsh",
+    "startLine": 1,
+    "endLine": 23
+  },
+  {
+    "outputFile": "CodeSystem-allergyintolerancecriticality-supplement.json",
+    "fshName": "SupplementAllergyIntoleranceCriticality",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-allergyintolerancecriticality-supplement.fsh",
+    "startLine": 1,
+    "endLine": 23
+  },
+  {
+    "outputFile": "CodeSystem-allergyintolerancetype-supplement.json",
+    "fshName": "SupplementAllergyIntoleranceType",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-allergyintolerancetype-supplement.fsh",
+    "startLine": 1,
+    "endLine": 20
+  },
+  {
+    "outputFile": "CodeSystem-allergyintoleranceverificationstatuscodes-supplement.json",
+    "fshName": "SupplementAllergyIntoleranceVerificationStatusCodes",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-allergyintoleranceverificationstatuscodes-supplement.fsh",
+    "startLine": 1,
+    "endLine": 29
+  },
+  {
+    "outputFile": "CodeSystem-careplanintent-supplement.json",
+    "fshName": "SupplementCarePlanIntent",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-careplanintent-supplement.fsh",
+    "startLine": 1,
+    "endLine": 41
+  },
+  {
     "outputFile": "CodeSystem-composition-attestation-mode-de-de.json",
     "fshName": "CompositionAttestationModedeDE",
     "fshType": "CodeSystem",
@@ -30,6 +78,14 @@
     "fshFile": "CodeSystem-condition-ver-status-de-de.fsh",
     "startLine": 1,
     "endLine": 51
+  },
+  {
+    "outputFile": "CodeSystem-contactpointsystem-supplement.json",
+    "fshName": "SupplementContactPointSystem",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-contactpointsystem-supplement.fsh",
+    "startLine": 1,
+    "endLine": 35
   },
   {
     "outputFile": "CodeSystem-data-absent-reason-de-de.json",
@@ -62,6 +118,62 @@
     "fshFile": "CodeSystem-diagnostic-report-status-de-de.fsh",
     "startLine": 1,
     "endLine": 67
+  },
+  {
+    "outputFile": "CodeSystem-eventstatus-supplement.json",
+    "fshName": "SupplementEventStatus",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-eventstatus-supplement.fsh",
+    "startLine": 1,
+    "endLine": 38
+  },
+  {
+    "outputFile": "CodeSystem-eventtiming-supplement.json",
+    "fshName": "SupplementEventTiming",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-eventtiming-supplement.fsh",
+    "startLine": 1,
+    "endLine": 50
+  },
+  {
+    "outputFile": "CodeSystem-fhirdevicestatusreason-supplement.json",
+    "fshName": "SupplementFHIRDeviceStatusReason",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-fhirdevicestatusreason-supplement.fsh",
+    "startLine": 1,
+    "endLine": 38
+  },
+  {
+    "outputFile": "CodeSystem-goalachievementstatus-supplement.json",
+    "fshName": "SupplementGoalAchievementStatus",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-goalachievementstatus-supplement.fsh",
+    "startLine": 1,
+    "endLine": 41
+  },
+  {
+    "outputFile": "CodeSystem-goallifecyclestatus-supplement.json",
+    "fshName": "SupplementGoalLifecycleStatus",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-goallifecyclestatus-supplement.fsh",
+    "startLine": 1,
+    "endLine": 41
+  },
+  {
+    "outputFile": "CodeSystem-goalpriority-supplement.json",
+    "fshName": "SupplementGoalPriority",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-goalpriority-supplement.fsh",
+    "startLine": 1,
+    "endLine": 23
+  },
+  {
+    "outputFile": "CodeSystem-hl7vscontactrole2-supplement.json",
+    "fshName": "SupplementHl7VSContactRole2",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-hl7vscontactrole2-supplement.fsh",
+    "startLine": 1,
+    "endLine": 50
   },
   {
     "outputFile": "CodeSystem-identifier-type-v2-supplement.json",
@@ -112,6 +224,14 @@
     "endLine": 43
   },
   {
+    "outputFile": "CodeSystem-questionnaireitemtype-supplement.json",
+    "fshName": "SupplementQuestionnaireItemType",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-questionnaireitemtype-supplement.fsh",
+    "startLine": 1,
+    "endLine": 65
+  },
+  {
     "outputFile": "CodeSystem-referencerange-meaning-de-de.json",
     "fshName": "ReferenceRangeMeaningdeDE",
     "fshType": "CodeSystem",
@@ -126,6 +246,14 @@
     "fshFile": "CodeSystem-request-priority-de-de.fsh",
     "startLine": 1,
     "endLine": 43
+  },
+  {
+    "outputFile": "CodeSystem-requeststatus-supplement.json",
+    "fshName": "SupplementRequestStatus",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-requeststatus-supplement.fsh",
+    "startLine": 1,
+    "endLine": 35
   },
   {
     "outputFile": "CodeSystem-sex-parameter-for-clinical-use-de-de.json",

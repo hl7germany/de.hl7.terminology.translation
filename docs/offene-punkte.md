@@ -15,9 +15,9 @@ Sammlung der offenen Befunde aus den Prüfungen in diesem Ordner. Die Details st
 
 | Regel | Stand |
 |---|---|
-| URL beginnt mit `http://terminology.hl7.org/`: auf die THO-Version zeigen, nie auf die Core-Kopie 4.0.1 | erfüllt, alle 14 THO-Supplements zeigen auf die Version aus `hl7.terminology.r4#7.4.0` |
-| URL beginnt mit `http://hl7.org/fhir/`: auf die Core-Version zeigen, in R4 also 4.0.1 | erfüllt, alle 9 Core-Supplements |
-| Als Language Pack markieren (Extension `codesystem-supplement-type` mit `lang-pack`) | erfüllt, alle 24 |
+| URL beginnt mit `http://terminology.hl7.org/`: auf die THO-Version zeigen, nie auf die Core-Kopie 4.0.1 | erfüllt, alle 20 THO-Supplements zeigen auf die Version aus `hl7.terminology.r4#7.4.0` |
+| URL beginnt mit `http://hl7.org/fhir/`: auf die Core-Version zeigen, in R4 also 4.0.1 | erfüllt, alle 19 Core-Supplements |
+| Als Language Pack markieren (Extension `codesystem-supplement-type` mit `lang-pack`) | erfüllt, alle 40 |
 | Versionen nachziehen: bei jedem THO-Release prüfen, ob sich die Version eines Ziel-CodeSystems geändert hat | derzeit stimmig mit THO 7.4.0. Daueraufgabe, siehe [technische-pruefung-supplements.md](technische-pruefung-supplements.md), Abschnitt 2 |
 
 ## Festlegungen
@@ -48,6 +48,8 @@ Review-Dokuments):
 | 2 | Aus de.basisprofil.r4 übernommen, Canonicals unverändert: administrative-gender-supplement, diagnosis-role-supplement, identifier-type-v2-supplement, marital-status-supplement, observation-category-supplement und supplement-iso-3166. Ihre Übersetzungen sind weder im Review-Dokument noch mit HL7 Austria abgeglichen. Publisher, Kontakt und Datum stammen noch aus de.basisprofil.r4, `effectivePeriod`, `lastReviewDate` und `artifact-author` fehlen. | – |
 | 3 | v2-0203 hat zwei Supplements: `v2-0203-de-de` und `identifier-type-v2-supplement` aus de.basisprofil.r4. Bei `PLAC` widersprechen sie sich („Identifikator des Auftraggebers“ bzw. „Auftragsnummer“). Nur `identifier-type-v2-supplement` übersetzt `DL`, `EN`, `MR` und `TAX`. | [review-uebersetzungen.md](review-uebersetzungen.md), `PLAC` |
 | 4 | supplement-iso-3166 zeigt ohne Version auf `urn:iso:std:iso:3166`. Die abgestimmten Regeln decken nur CodeSystems von HL7 ab. | – |
+| 5 | Aus de.fhir.terminologie übernommen, Canonicals unverändert (`http://fhir.de/terminologie/CodeSystem/…`): 16 Supplements für allergy-intolerance-category, -criticality und -type, allergyintolerance-clinical und -verification, contact-point-system, device-status-reason, event-status, event-timing, goal-achievement, goal-priority, goal-status, item-type, request-intent, request-status und v2-0131. Sie stammen von 2022 und haben Status `draft` und `experimental`. Ihre Übersetzungen sind weder im Review-Dokument noch mit HL7 Austria abgeglichen. [Issue #8](https://github.com/hl7germany/de.hl7.terminology.translation/issues/8) meldet darin Schreibfehler. Aus event-timing ist `IMD` entfernt, den Code gibt es erst in R5. | – |
+| 6 | Aus de.fhir.terminologie nicht übernommen: medication-statement-status (zwei der drei Codes gibt es erst in R5), absent-unknown-uv-ips (nur in IPS 1.1.0, siehe [Issue #9](https://github.com/hl7germany/de.hl7.terminology.translation/issues/9)) sowie die Supplements für administrative-gender, condition-clinical, device-nametype, diagnostic-report-status, referencerange-meaning, request-priority und v3-ObservationInterpretation. Für diese sieben liegt hier schon ein Supplement vor. Ihre Canonicals aus de.fhir.terminologie werden nicht fortgeführt. | – |
 
 Abgesehen von Nr. 3 widersprechen sich die FSH-Dateien nicht. Die 18 ursprünglichen Supplements widersprechen auch nicht
 den mit HL7 Austria abgestimmten Übersetzungen, und gleiche englische Begriffe sind darin gleich übersetzt.
@@ -62,7 +64,7 @@ den mit HL7 Austria abgestimmten Übersetzungen, und gleiche englische Begriffe 
 
 ## Für die Release Notes
 
-- Die 14 THO-Supplements sind an eine bestimmte CodeSystem-Version gebunden. Alle 14 greifen nur mit
+- Die 20 THO-Supplements sind an eine bestimmte CodeSystem-Version gebunden. Alle 20 greifen nur mit
   `hl7.terminology.r4` 7.3.0 oder 7.4.0, siehe [technische-pruefung-supplements.md](technische-pruefung-supplements.md),
   Abschnitt 2.
 - device-nametype: Das Supplement ist für R4 korrekt. Ab R6 bindet `Device.name.type` an die THO-Fassung unter eigener
