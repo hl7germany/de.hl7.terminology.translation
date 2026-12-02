@@ -1,5 +1,13 @@
 [
   {
+    "outputFile": "CodeSystem-administrative-gender-supplement.json",
+    "fshName": "SupplementAdministrativeGender",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-administrative-gender-supplement.fsh",
+    "startLine": 1,
+    "endLine": 30
+  },
+  {
     "outputFile": "CodeSystem-composition-attestation-mode-de-de.json",
     "fshName": "CompositionAttestationModedeDE",
     "fshType": "CodeSystem",
@@ -40,12 +48,44 @@
     "endLine": 51
   },
   {
+    "outputFile": "CodeSystem-diagnosis-role-supplement.json",
+    "fshName": "DiagnosisRole",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-diagnosis-role-supplement.fsh",
+    "startLine": 1,
+    "endLine": 39
+  },
+  {
     "outputFile": "CodeSystem-diagnostic-report-status-de-de.json",
     "fshName": "DiagnosticReportStatusdeDE",
     "fshType": "CodeSystem",
     "fshFile": "CodeSystem-diagnostic-report-status-de-de.fsh",
     "startLine": 1,
     "endLine": 67
+  },
+  {
+    "outputFile": "CodeSystem-identifier-type-v2-supplement.json",
+    "fshName": "SupplementIdentifierTypeV2",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-identifier-type-v2-supplement.fsh",
+    "startLine": 1,
+    "endLine": 33
+  },
+  {
+    "outputFile": "CodeSystem-marital-status-supplement.json",
+    "fshName": "SupplementMaritalStatus",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-marital-status-supplement.fsh",
+    "startLine": 1,
+    "endLine": 45
+  },
+  {
+    "outputFile": "CodeSystem-observation-category-supplement.json",
+    "fshName": "SupplementObservationCategory",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-observation-category-supplement.fsh",
+    "startLine": 1,
+    "endLine": 45
   },
   {
     "outputFile": "CodeSystem-observation-interpretation-de-de.json",
@@ -102,6 +142,14 @@
     "fshFile": "CodeSystem-specimen-status-de-de.fsh",
     "startLine": 1,
     "endLine": 43
+  },
+  {
+    "outputFile": "CodeSystem-supplement-iso-3166.json",
+    "fshName": "CodeSystemSupplementISO3166",
+    "fshType": "CodeSystem",
+    "fshFile": "CodeSystem-supplement-iso-3166.fsh",
+    "startLine": 1,
+    "endLine": 765
   },
   {
     "outputFile": "CodeSystem-v2-0203-de-de.json",

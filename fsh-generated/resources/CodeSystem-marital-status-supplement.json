@@ -1,0 +1,121 @@
+{
+  "resourceType": "CodeSystem",
+  "status": "active",
+  "content": "supplement",
+  "name": "SupplementMaritalStatus",
+  "id": "marital-status-supplement",
+  "title": "Deutsche Übersetzungen für MaritalStatus",
+  "description": "Dieses CodeSystem-Supplement ergänzt `v3-MaritalStatus` um deutsche Bezeichnungen. Es dient der sprachlich verständlichen Verwendung internationaler Familienstandscodes.",
+  "version": "0.1.0",
+  "url": "http://fhir.de/CodeSystem/marital-status-supplement",
+  "concept": [
+    {
+      "code": "A",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "annulliert"
+        }
+      ]
+    },
+    {
+      "code": "D",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "geschieden"
+        }
+      ]
+    },
+    {
+      "code": "L",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "getrennt lebend"
+        }
+      ]
+    },
+    {
+      "code": "M",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "verheiratet"
+        }
+      ]
+    },
+    {
+      "code": "P",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "polygam"
+        }
+      ]
+    },
+    {
+      "code": "S",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "ledig"
+        }
+      ]
+    },
+    {
+      "code": "T",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "Lebenspartner"
+        }
+      ]
+    },
+    {
+      "code": "U",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "unverheiratet"
+        }
+      ]
+    },
+    {
+      "code": "W",
+      "designation": [
+        {
+          "language": "de-DE",
+          "value": "verwitwet"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.1"
+    ]
+  },
+  "experimental": false,
+  "date": "2025-12-23",
+  "publisher": "HL7 Deutschland e.V. (Technisches Komitee FHIR)",
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "http://hl7.de/technische-komitees/fhir/"
+        }
+      ]
+    }
+  ],
+  "language": "de-DE",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type",
+      "valueCode": "lang-pack"
+    }
+  ],
+  "supplements": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus|5.0.0",
+  "copyright": "HL7 Deutschland e.V."
+}

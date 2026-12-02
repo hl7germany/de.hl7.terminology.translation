@@ -15,9 +15,9 @@ Sammlung der offenen Befunde aus den Prüfungen in diesem Ordner. Die Details st
 
 | Regel | Stand |
 |---|---|
-| URL beginnt mit `http://terminology.hl7.org/`: auf die THO-Version zeigen, nie auf die Core-Kopie 4.0.1 | erfüllt, alle 10 THO-Supplements zeigen auf die Version aus `hl7.terminology.r4#7.4.0` |
-| URL beginnt mit `http://hl7.org/fhir/`: auf die Core-Version zeigen, in R4 also 4.0.1 | erfüllt, alle 8 Core-Supplements |
-| Als Language Pack markieren (Extension `codesystem-supplement-type` mit `lang-pack`) | erfüllt mit PR #3, alle 18 |
+| URL beginnt mit `http://terminology.hl7.org/`: auf die THO-Version zeigen, nie auf die Core-Kopie 4.0.1 | erfüllt, alle 14 THO-Supplements zeigen auf die Version aus `hl7.terminology.r4#7.4.0` |
+| URL beginnt mit `http://hl7.org/fhir/`: auf die Core-Version zeigen, in R4 also 4.0.1 | erfüllt, alle 9 Core-Supplements |
+| Als Language Pack markieren (Extension `codesystem-supplement-type` mit `lang-pack`) | erfüllt, alle 24 |
 | Versionen nachziehen: bei jedem THO-Release prüfen, ob sich die Version eines Ziel-CodeSystems geändert hat | derzeit stimmig mit THO 7.4.0. Daueraufgabe, siehe [technische-pruefung-supplements.md](technische-pruefung-supplements.md), Abschnitt 2 |
 
 ## Festlegungen
@@ -38,15 +38,19 @@ Review-Dokuments):
   einem Widerspruch *abgestimmt AT*. Für die 5 Codes ohne Fassung *abgestimmt AT* ist es unverändert geblieben.
 - 78 Codes, für die es noch keine abgestimmte Fassung gibt.
   Darunter v2-0203 `PLAC`: Im FSH steht „Identifikator des Auftraggebers“, de.basisprofil.r4 1.6.0 übersetzt „Auftragsnummer“.
+  Beide Fassungen liegen inzwischen in diesem Package, siehe *Offen im FSH*, Nr. 3.
 
 ## Offen im FSH
 
 | Nr. | Punkt | Details |
 |---|---|---|
 | 1 | Die Extension `codesystem-supplement-type` ist in keinem veröffentlichten Extensions-Paket definiert. Die Validierung der Supplements selbst meldet sie deshalb als unbekannt. Klärung bei HL7 International (Zulip oder Jira). | [technische-pruefung-supplements.md](technische-pruefung-supplements.md), Abschnitt 3 |
+| 2 | Aus de.basisprofil.r4 übernommen, Canonicals unverändert: administrative-gender-supplement, diagnosis-role-supplement, identifier-type-v2-supplement, marital-status-supplement, observation-category-supplement und supplement-iso-3166. Ihre Übersetzungen sind weder im Review-Dokument noch mit HL7 Austria abgeglichen. Publisher, Kontakt und Datum stammen noch aus de.basisprofil.r4, `effectivePeriod`, `lastReviewDate` und `artifact-author` fehlen. | – |
+| 3 | v2-0203 hat zwei Supplements: `v2-0203-de-de` und `identifier-type-v2-supplement` aus de.basisprofil.r4. Bei `PLAC` widersprechen sie sich („Identifikator des Auftraggebers“ bzw. „Auftragsnummer“). Nur `identifier-type-v2-supplement` übersetzt `DL`, `EN`, `MR` und `TAX`. | [review-uebersetzungen.md](review-uebersetzungen.md), `PLAC` |
+| 4 | supplement-iso-3166 zeigt ohne Version auf `urn:iso:std:iso:3166`. Die abgestimmten Regeln decken nur CodeSystems von HL7 ab. | – |
 
-Die FSH-Dateien widersprechen sonst weder einander noch den mit HL7 Austria abgestimmten Übersetzungen. Gleiche englische
-Begriffe sind in allen 18 Supplements gleich übersetzt.
+Abgesehen von Nr. 3 widersprechen sich die FSH-Dateien nicht. Die 18 ursprünglichen Supplements widersprechen auch nicht
+den mit HL7 Austria abgestimmten Übersetzungen, und gleiche englische Begriffe sind darin gleich übersetzt.
 
 ## Für die Abstimmung mit HL7 Austria
 
@@ -58,7 +62,7 @@ Begriffe sind in allen 18 Supplements gleich übersetzt.
 
 ## Für die Release Notes
 
-- Die 10 THO-Supplements sind an eine bestimmte CodeSystem-Version gebunden. Alle 10 greifen nur mit
+- Die 14 THO-Supplements sind an eine bestimmte CodeSystem-Version gebunden. Alle 14 greifen nur mit
   `hl7.terminology.r4` 7.3.0 oder 7.4.0, siehe [technische-pruefung-supplements.md](technische-pruefung-supplements.md),
   Abschnitt 2.
 - device-nametype: Das Supplement ist für R4 korrekt. Ab R6 bindet `Device.name.type` an die THO-Fassung unter eigener
